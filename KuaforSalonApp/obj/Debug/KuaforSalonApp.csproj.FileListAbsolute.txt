@@ -1,0 +1,11 @@
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\bin\Debug\KuaforSalonApp.exe.config
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\bin\Debug\KuaforSalonApp.exe
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\bin\Debug\KuaforSalonApp.pdb
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.csproj.AssemblyReference.cache
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.Form1.resources
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.Properties.Resources.resources
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.csproj.GenerateResource.cache
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.csproj.CoreCompileInputs.cache
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.exe
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.pdb
+C:\Users\Boss\Desktop\C#egitim_1\KuaforSalonApp\KuaforSalonApp\obj\Debug\KuaforSalonApp.exe.config
